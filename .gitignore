@@ -4,6 +4,7 @@
 # Thư viện và bản build
 node_modules/
 dist/
+.vercel
 
 # Python
 __pycache__/
